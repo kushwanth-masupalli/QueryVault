@@ -1,0 +1,37 @@
+
+Loan Amount:
+- Minimum: ₹1,00,000 (₹1 lakh)
+- Maximum: ₹25,00,000 (₹25 lakhs)
+
+Eligibility:
+1. Age: 21–60 years (salaried), 21–65 years (self-employed).
+2. Proof of income and stable credit history.
+3. Valid driving license required.
+
+Interest Rate:
+- Floating: 9.00% – 12.50% per annum
+- Fixed: 10.50% – 13.50% per annum
+
+Tenure:
+- 1 year to 7 years (12–84 months)
+
+Repayment Options:
+- EMI through auto-debit/cheque.
+- Part-prepayment/foreclosure allowed with nominal charges.
+
+Benefits:
+1. Up to 90% of on-road price financed.
+2. Quick approval and minimal paperwork.
+3. Tax benefits for vehicles used for business purposes.
+
+Documents Required:
+- Proof of Identity: Aadhar/PAN/Passport
+- Proof of Income: Salary slips/Bank statements/IT returns
+- Car Invoice/Quotation from dealer
+- Address Proof: Utility bills/Driving license/Passport
+
+General Terms:
+- Vehicle remains hypothecated to lender until full repayment.
+- Comprehensive insurance must be maintained during loan tenure.
+- Lender reserves the right to repossess vehicle in case of default.
+- Late EMI payments attract penalties.
