@@ -80,11 +80,11 @@ pip install -r requirements.txt
 ### Set up environment variables:
 Create a .env file in the project's root directory and add your API keys:
 
-
-# GOOGLE_API="YOUR_GOOGLE_GEMINI_API_KEY"
-# PINECONE_API="YOUR_PINECONE_API_KEY"
-# INDEX_HOST="YOUR_PINECONE_INDEX_HOST"
-
+```
+ GOOGLE_API="YOUR_GOOGLE_GEMINI_API_KEY"
+PINECONE_API="YOUR_PINECONE_API_KEY"
+INDEX_HOST="YOUR_PINECONE_INDEX_HOST"
+```
 ### Usage
 ## 1. Index Your Documents
 Place your .txt files in the documents folder, organized by category. The main.py script will automatically traverse this directory. Run the script to process and index them:
