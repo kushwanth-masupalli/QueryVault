@@ -59,9 +59,11 @@ Project Structure
 ### 🔄 System PipelineGetting Started
 ## Prerequisites
 
+```
 Python 3.9+
 A Pinecone API key and an active Pinecone index.
 A Google Gemini API key.
+```
 
 ### Setup
 ## Clone the repository:
