@@ -38,7 +38,7 @@ This RAG system overcomes these limitations by **grounding responses directly in
 
 ---
 
-
+```
 Project Structure
 .
 ├── .env                  # Environment variables for API keys
@@ -53,7 +53,7 @@ Project Structure
 │       └── document_b.txt
 └── requirements.txt      # Project dependencies
 
-
+```
 
 
 ### 🔄 System PipelineGetting Started
@@ -66,7 +66,6 @@ A Google Gemini API key.
 ### Setup
 ## Clone the repository:
 
-### Clone the repository
 ```bash
 git clone https://github.com/your-username/your-repo-name.git
 cd your-repo-name
@@ -75,23 +74,22 @@ cd your-repo-name
 ### Install dependencies:
 
 ```Bash
-
 pip install -r requirements.txt
 ```
 
 ### Set up environment variables:
 Create a .env file in the project's root directory and add your API keys:
 
-GOOGLE_API="YOUR_GOOGLE_GEMINI_API_KEY"
-PINECONE_API="YOUR_PINECONE_API_KEY"
-INDEX_HOST="YOUR_PINECONE_INDEX_HOST"
+
+# GOOGLE_API="YOUR_GOOGLE_GEMINI_API_KEY"
+# PINECONE_API="YOUR_PINECONE_API_KEY"
+# INDEX_HOST="YOUR_PINECONE_INDEX_HOST"
 
 ### Usage
 ## 1. Index Your Documents
 Place your .txt files in the documents folder, organized by category. The main.py script will automatically traverse this directory. Run the script to process and index them:
 
 ```bash
-
 python main.py
 ```
 This will create vector embeddings and store them in your Pinecone index.
@@ -99,7 +97,6 @@ This will create vector embeddings and store them in your Pinecone index.
 ## 2. Start the Chatbot
 After the documents are indexed, run the query.py script to launch the conversational interface.
 ```bash
-
 python query.py
 ```
 The chatbot will prompt you to enter a question. To exit, simply type exit or quit.
